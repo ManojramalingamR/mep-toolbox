@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mep-toolbox"
+version = "0.1.0"
+description = "Six original, dependency-free MEP estimating and unit conversion utilities"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "MEP Toolbox Contributors"}]
+keywords = ["mep", "hvac", "unit-conversion", "engineering", "tkinter"]
+dependencies = []
+
+[project.scripts]
+mep-toolbox = "mep_toolbox.cli:main"
+mep-toolbox-gui = "mep_toolbox.gui:launch"
+
+[tool.setuptools.packages.find]
+include = ["mep_toolbox*"]
